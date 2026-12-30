@@ -1,0 +1,408 @@
+{
+  "argus_formula_verification": {
+    "sload_naive_8*sbytes/dur": {
+      "median_rel_error": 0.333333,
+      "pct_within_2pct": 8.93
+    },
+    "sload_argus_8*sbytes*(spkts-1)/(spkts*dur)": {
+      "median_rel_error": 0.0,
+      "pct_within_2pct": 100.0
+    },
+    "dload_naive_8*dbytes/dur": {
+      "median_rel_error": 0.110795,
+      "pct_within_2pct": 12.81
+    },
+    "dload_argus_8*dbytes*(dpkts-1)/(dpkts*dur)": {
+      "median_rel_error": 0.000161,
+      "pct_within_2pct": 100.0
+    }
+  },
+  "split_hygiene": {
+    "official_train_rows": 175341,
+    "val_split_rows": 35069,
+    "inner_train_rows": 140272,
+    "official_test_rows_untouched": 82332,
+    "test_overlapping_train_rows": 34618
+  },
+  "models_comparison": {
+    "baseline_v1_dedup": {
+      "test_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.867451,
+        "precision": 0.817829,
+        "recall": 0.97686,
+        "f1_score": 0.890298,
+        "roc_auc": 0.978618,
+        "pr_auc": 0.982934,
+        "fpr": 0.266595,
+        "fnr": 0.02314,
+        "tn": 27136,
+        "fp": 9864,
+        "fn": 1049,
+        "tp": 44283
+      },
+      "calibration": {
+        "brier_score": 0.079072,
+        "ece": 0.087127,
+        "mce": 0.348055
+      },
+      "non_overlap_test": {
+        "threshold": 0.5,
+        "accuracy": 0.817265,
+        "precision": 0.700908,
+        "recall": 0.954231,
+        "f1_score": 0.808184,
+        "roc_auc": 0.95841,
+        "pr_auc": 0.947504,
+        "fpr": 0.275356,
+        "fnr": 0.045769,
+        "tn": 20627,
+        "fp": 7838,
+        "fn": 881,
+        "tp": 18368
+      }
+    },
+    "m1_full_prior_same_params": {
+      "train_seconds": 12.97,
+      "test_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.867864,
+        "precision": 0.817147,
+        "recall": 0.97911,
+        "f1_score": 0.890827,
+        "roc_auc": 0.980293,
+        "pr_auc": 0.985677,
+        "fpr": 0.268432,
+        "fnr": 0.02089,
+        "tn": 27068,
+        "fp": 9932,
+        "fn": 947,
+        "tp": 44385
+      },
+      "calibration": {
+        "brier_score": 0.080136,
+        "ece": 0.088513,
+        "mce": 0.371314
+      },
+      "non_overlap_test": {
+        "threshold": 0.5,
+        "accuracy": 0.811816,
+        "precision": 0.693219,
+        "recall": 0.957089,
+        "f1_score": 0.804059,
+        "roc_auc": 0.956899,
+        "pr_auc": 0.946402,
+        "fpr": 0.286422,
+        "fnr": 0.042911,
+        "tn": 20312,
+        "fp": 8153,
+        "fn": 826,
+        "tp": 18423
+      }
+    },
+    "m2_tuned_flow13_raw_05": {
+      "best_config": {
+        "name": "cfg_d6_lr06",
+        "best_iteration": 448,
+        "train_seconds": 26.8,
+        "val_metrics": {
+          "threshold": 0.5,
+          "accuracy": 0.946049,
+          "precision": 0.948675,
+          "recall": 0.973396,
+          "f1_score": 0.960877,
+          "roc_auc": 0.990191,
+          "pr_auc": 0.995317,
+          "fpr": 0.112232,
+          "fnr": 0.026604,
+          "tn": 9943,
+          "fp": 1257,
+          "fn": 635,
+          "tp": 23234
+        },
+        "val_brier": 0.035628,
+        "val_ece": 0.002818,
+        "params": {
+          "n_estimators": 450,
+          "max_depth": 6,
+          "learning_rate": 0.06,
+          "min_child_weight": 3,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "gamma": 0.1,
+          "reg_alpha": 0.2,
+          "reg_lambda": 2.0
+        }
+      },
+      "test_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.870111,
+        "precision": 0.821234,
+        "recall": 0.976705,
+        "f1_score": 0.892248,
+        "roc_auc": 0.980124,
+        "pr_auc": 0.985577,
+        "fpr": 0.260486,
+        "fnr": 0.023295,
+        "tn": 27362,
+        "fp": 9638,
+        "fn": 1056,
+        "tp": 44276
+      },
+      "calibration": {
+        "brier_score": 0.07902,
+        "ece": 0.085684,
+        "mce": 0.372405
+      },
+      "non_overlap_test": {
+        "threshold": 0.5,
+        "accuracy": 0.81496,
+        "precision": 0.69884,
+        "recall": 0.95127,
+        "f1_score": 0.805747,
+        "roc_auc": 0.956699,
+        "pr_auc": 0.946289,
+        "fpr": 0.277218,
+        "fnr": 0.04873,
+        "tn": 20574,
+        "fp": 7891,
+        "fn": 938,
+        "tp": 18311
+      }
+    },
+    "m2_tuned_flow13_val_best_f1_thr": {
+      "threshold": 0.5,
+      "accuracy": 0.870111,
+      "precision": 0.821234,
+      "recall": 0.976705,
+      "f1_score": 0.892248,
+      "roc_auc": 0.980124,
+      "pr_auc": 0.985577,
+      "fpr": 0.260486,
+      "fnr": 0.023295,
+      "tn": 27362,
+      "fp": 9638,
+      "fn": 1056,
+      "tp": 44276
+    },
+    "m2_tuned_flow13_soc_fpr10_thr": {
+      "threshold": 0.54,
+      "accuracy": 0.881468,
+      "precision": 0.840405,
+      "recall": 0.968676,
+      "f1_score": 0.899993,
+      "roc_auc": 0.980124,
+      "pr_auc": 0.985577,
+      "fpr": 0.225378,
+      "fnr": 0.031324,
+      "tn": 28661,
+      "fp": 8339,
+      "fn": 1420,
+      "tp": 43912
+    },
+    "reference_full_42_features": {
+      "note": "Reference benchmark ONLY \u2014 NOT deployable on Zeek conn.log without packet-level extraction.",
+      "test_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.876281,
+        "precision": 0.824285,
+        "recall": 0.985353,
+        "f1_score": 0.897651,
+        "roc_auc": 0.984846,
+        "pr_auc": 0.988846,
+        "fpr": 0.257351,
+        "fnr": 0.014647,
+        "tn": 27478,
+        "fp": 9522,
+        "fn": 664,
+        "tp": 44668
+      },
+      "calibration": {
+        "brier_score": 0.080546,
+        "ece": 0.092186,
+        "mce": 0.436132
+      }
+    }
+  },
+  "tuning_trials_on_val": [
+    {
+      "name": "cfg_d6_lr06",
+      "best_iteration": 448,
+      "train_seconds": 26.8,
+      "val_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.946049,
+        "precision": 0.948675,
+        "recall": 0.973396,
+        "f1_score": 0.960877,
+        "roc_auc": 0.990191,
+        "pr_auc": 0.995317,
+        "fpr": 0.112232,
+        "fnr": 0.026604,
+        "tn": 9943,
+        "fp": 1257,
+        "fn": 635,
+        "tp": 23234
+      },
+      "val_brier": 0.035628,
+      "val_ece": 0.002818,
+      "params": {
+        "n_estimators": 450,
+        "max_depth": 6,
+        "learning_rate": 0.06,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "gamma": 0.1,
+        "reg_alpha": 0.2,
+        "reg_lambda": 2.0
+      }
+    },
+    {
+      "name": "cfg_d8_lr05",
+      "best_iteration": 490,
+      "train_seconds": 31.52,
+      "val_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.945679,
+        "precision": 0.949566,
+        "recall": 0.971804,
+        "f1_score": 0.960557,
+        "roc_auc": 0.990283,
+        "pr_auc": 0.995371,
+        "fpr": 0.11,
+        "fnr": 0.028196,
+        "tn": 9968,
+        "fp": 1232,
+        "fn": 673,
+        "tp": 23196
+      },
+      "val_brier": 0.035537,
+      "val_ece": 0.002743,
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.05,
+        "min_child_weight": 5,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "gamma": 0.2,
+        "reg_alpha": 0.5,
+        "reg_lambda": 3.0
+      }
+    },
+    {
+      "name": "cfg_d10_lr04",
+      "best_iteration": 548,
+      "train_seconds": 43.43,
+      "val_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.945621,
+        "precision": 0.950928,
+        "recall": 0.970171,
+        "f1_score": 0.960453,
+        "roc_auc": 0.990199,
+        "pr_auc": 0.99533,
+        "fpr": 0.106696,
+        "fnr": 0.029829,
+        "tn": 10005,
+        "fp": 1195,
+        "fn": 712,
+        "tp": 23157
+      },
+      "val_brier": 0.035673,
+      "val_ece": 0.003532,
+      "params": {
+        "n_estimators": 600,
+        "max_depth": 10,
+        "learning_rate": 0.04,
+        "min_child_weight": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.75,
+        "gamma": 0.3,
+        "reg_alpha": 1.0,
+        "reg_lambda": 4.0
+      }
+    },
+    {
+      "name": "cfg_d8_bal",
+      "best_iteration": 499,
+      "train_seconds": 32.6,
+      "val_metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.938093,
+        "precision": 0.975541,
+        "recall": 0.932423,
+        "f1_score": 0.953495,
+        "roc_auc": 0.990253,
+        "pr_auc": 0.995359,
+        "fpr": 0.049821,
+        "fnr": 0.067577,
+        "tn": 10642,
+        "fp": 558,
+        "fn": 1613,
+        "tp": 22256
+      },
+      "val_brier": 0.039666,
+      "val_ece": 0.027994,
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.05,
+        "min_child_weight": 5,
+        "subsample": 0.85,
+        "colsample_bytree": 0.8,
+        "gamma": 0.2,
+        "reg_alpha": 0.5,
+        "reg_lambda": 2.5,
+        "scale_pos_weight": 0.4692
+      }
+    }
+  ],
+  "calibration_comparison": {
+    "raw": {
+      "brier_score": 0.07902,
+      "ece": 0.085684,
+      "mce": 0.372405,
+      "f1_05": 0.892248,
+      "fpr_05": 0.260486,
+      "recall_05": 0.976705
+    },
+    "platt_sigmoid": {
+      "brier_score": 0.078962,
+      "ece": 0.085328,
+      "mce": 0.414788,
+      "f1_05": 0.89339,
+      "fpr_05": 0.254946,
+      "recall_05": 0.975315
+    },
+    "isotonic": {
+      "brier_score": 0.079304,
+      "ece": 0.085479,
+      "mce": 0.380505,
+      "f1_05": 0.891278,
+      "fpr_05": 0.264784,
+      "recall_05": 0.97761
+    }
+  },
+  "m2_shap_additivity_check": {
+    "samples_checked": 200,
+    "max_abs_margin_error": 7.152557373046875e-06,
+    "passed_1e_4": true
+  },
+  "m2_global_mean_abs_shap": {
+    "smean": 0.8572095632553101,
+    "proto": 0.7341587971495755,
+    "state": 0.47397860151249915,
+    "service": 0.4243394648656249,
+    "spkts": 0.3347240388393402,
+    "rate": 0.3198692798614502,
+    "dload": 0.31367385387420654,
+    "sbytes": 0.2585526704788208,
+    "sload": 0.22277973592281342,
+    "dbytes": 0.219621941447258,
+    "dmean": 0.2002093642950058,
+    "dur": 0.16322685778141022,
+    "dpkts": 0.08586788177490234
+  }
+}

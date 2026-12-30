@@ -1,0 +1,546 @@
+{
+  "model_name": "XGBoost-IDS-FlowAware",
+  "model_version": "2.0.0",
+  "dataset_name": "UNSW-NB15 (flow-compatible 13-feature subset, full train prior)",
+  "trained_at": "2026-12-29T05:40:31.563377+00:00",
+  "random_seed": 42,
+  "preprocessing_version": "2.0.0 (RobustScaler + OneHotEncoder fit on inner 80% train only)",
+  "required_features": [
+    "dur",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sload",
+    "dload",
+    "smean",
+    "dmean",
+    "proto",
+    "service",
+    "state"
+  ],
+  "numeric_features": [
+    "dur",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sload",
+    "dload",
+    "smean",
+    "dmean"
+  ],
+  "categorical_features": [
+    "proto",
+    "service",
+    "state"
+  ],
+  "transformed_feature_names": [
+    "dur",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sload",
+    "dload",
+    "smean",
+    "dmean",
+    "proto_3pc",
+    "proto_a/n",
+    "proto_aes-sp3-d",
+    "proto_any",
+    "proto_argus",
+    "proto_aris",
+    "proto_arp",
+    "proto_ax.25",
+    "proto_bbn-rcc",
+    "proto_bna",
+    "proto_br-sat-mon",
+    "proto_cbt",
+    "proto_cftp",
+    "proto_chaos",
+    "proto_compaq-peer",
+    "proto_cphb",
+    "proto_cpnx",
+    "proto_crtp",
+    "proto_crudp",
+    "proto_dcn",
+    "proto_ddp",
+    "proto_ddx",
+    "proto_dgp",
+    "proto_egp",
+    "proto_eigrp",
+    "proto_emcon",
+    "proto_encap",
+    "proto_etherip",
+    "proto_fc",
+    "proto_fire",
+    "proto_ggp",
+    "proto_gmtp",
+    "proto_gre",
+    "proto_hmp",
+    "proto_i-nlsp",
+    "proto_iatp",
+    "proto_ib",
+    "proto_icmp",
+    "proto_idpr",
+    "proto_idpr-cmtp",
+    "proto_idrp",
+    "proto_ifmp",
+    "proto_igmp",
+    "proto_igp",
+    "proto_il",
+    "proto_ip",
+    "proto_ipcomp",
+    "proto_ipcv",
+    "proto_ipip",
+    "proto_iplt",
+    "proto_ipnip",
+    "proto_ippc",
+    "proto_ipv6",
+    "proto_ipv6-frag",
+    "proto_ipv6-no",
+    "proto_ipv6-opts",
+    "proto_ipv6-route",
+    "proto_ipx-n-ip",
+    "proto_irtp",
+    "proto_isis",
+    "proto_iso-ip",
+    "proto_iso-tp4",
+    "proto_kryptolan",
+    "proto_l2tp",
+    "proto_larp",
+    "proto_leaf-1",
+    "proto_leaf-2",
+    "proto_merit-inp",
+    "proto_mfe-nsp",
+    "proto_mhrp",
+    "proto_micp",
+    "proto_mobile",
+    "proto_mtp",
+    "proto_mux",
+    "proto_narp",
+    "proto_netblt",
+    "proto_nsfnet-igp",
+    "proto_nvp",
+    "proto_ospf",
+    "proto_pgm",
+    "proto_pim",
+    "proto_pipe",
+    "proto_pnni",
+    "proto_pri-enc",
+    "proto_prm",
+    "proto_ptp",
+    "proto_pup",
+    "proto_pvp",
+    "proto_qnx",
+    "proto_rdp",
+    "proto_rsvp",
+    "proto_rtp",
+    "proto_rvd",
+    "proto_sat-expak",
+    "proto_sat-mon",
+    "proto_sccopmce",
+    "proto_scps",
+    "proto_sctp",
+    "proto_sdrp",
+    "proto_secure-vmtp",
+    "proto_sep",
+    "proto_skip",
+    "proto_sm",
+    "proto_smp",
+    "proto_snp",
+    "proto_sprite-rpc",
+    "proto_sps",
+    "proto_srp",
+    "proto_st2",
+    "proto_stp",
+    "proto_sun-nd",
+    "proto_swipe",
+    "proto_tcf",
+    "proto_tcp",
+    "proto_tlsp",
+    "proto_tp++",
+    "proto_trunk-1",
+    "proto_trunk-2",
+    "proto_ttp",
+    "proto_udp",
+    "proto_unas",
+    "proto_uti",
+    "proto_vines",
+    "proto_visa",
+    "proto_vmtp",
+    "proto_vrrp",
+    "proto_wb-expak",
+    "proto_wb-mon",
+    "proto_wsn",
+    "proto_xnet",
+    "proto_xns-idp",
+    "proto_xtp",
+    "proto_zero",
+    "service_-",
+    "service_dhcp",
+    "service_dns",
+    "service_ftp",
+    "service_ftp-data",
+    "service_http",
+    "service_irc",
+    "service_pop3",
+    "service_radius",
+    "service_smtp",
+    "service_snmp",
+    "service_ssh",
+    "service_ssl",
+    "state_CON",
+    "state_ECO",
+    "state_FIN",
+    "state_INT",
+    "state_PAR",
+    "state_REQ",
+    "state_RST"
+  ],
+  "decision_threshold": 0.54,
+  "threshold_selection_note": "Selected strictly on inner 20% validation split to keep validation FPR <= 10% while maximizing recall.",
+  "class_labels": {
+    "0": "Normal",
+    "1": "Attack"
+  },
+  "hyperparameters": {
+    "n_estimators": 450,
+    "max_depth": 6,
+    "learning_rate": 0.06,
+    "min_child_weight": 3,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "gamma": 0.1,
+    "reg_alpha": 0.2,
+    "reg_lambda": 2.0
+  },
+  "test_metrics": {
+    "accuracy": 0.881468,
+    "precision": 0.840405,
+    "recall": 0.968676,
+    "f1_score": 0.899993,
+    "roc_auc": 0.980124,
+    "threshold": 0.54,
+    "support": 82332,
+    "positive_rate": 0.5506,
+    "confusion_matrix": {
+      "tn": 28661,
+      "fp": 8339,
+      "fn": 1420,
+      "tp": 43912
+    },
+    "roc_curve": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.49424
+      },
+      {
+        "fpr": 3e-05,
+        "tpr": 0.57659
+      },
+      {
+        "fpr": 0.00024,
+        "tpr": 0.60079
+      },
+      {
+        "fpr": 0.00046,
+        "tpr": 0.62444
+      },
+      {
+        "fpr": 0.00051,
+        "tpr": 0.65201
+      },
+      {
+        "fpr": 0.00062,
+        "tpr": 0.67643
+      },
+      {
+        "fpr": 0.00092,
+        "tpr": 0.72057
+      },
+      {
+        "fpr": 0.00124,
+        "tpr": 0.75357
+      },
+      {
+        "fpr": 0.00195,
+        "tpr": 0.7868
+      },
+      {
+        "fpr": 0.00443,
+        "tpr": 0.81697
+      },
+      {
+        "fpr": 0.00743,
+        "tpr": 0.83773
+      },
+      {
+        "fpr": 0.01035,
+        "tpr": 0.85721
+      },
+      {
+        "fpr": 0.01457,
+        "tpr": 0.86641
+      },
+      {
+        "fpr": 0.01941,
+        "tpr": 0.87466
+      },
+      {
+        "fpr": 0.02492,
+        "tpr": 0.88245
+      },
+      {
+        "fpr": 0.03105,
+        "tpr": 0.88906
+      },
+      {
+        "fpr": 0.03759,
+        "tpr": 0.89531
+      },
+      {
+        "fpr": 0.04514,
+        "tpr": 0.90126
+      },
+      {
+        "fpr": 0.05305,
+        "tpr": 0.90711
+      },
+      {
+        "fpr": 0.06238,
+        "tpr": 0.9117
+      },
+      {
+        "fpr": 0.07173,
+        "tpr": 0.91637
+      },
+      {
+        "fpr": 0.08014,
+        "tpr": 0.92085
+      },
+      {
+        "fpr": 0.08989,
+        "tpr": 0.92491
+      },
+      {
+        "fpr": 0.11395,
+        "tpr": 0.93241
+      },
+      {
+        "fpr": 0.13141,
+        "tpr": 0.93852
+      },
+      {
+        "fpr": 0.14349,
+        "tpr": 0.94359
+      },
+      {
+        "fpr": 0.15735,
+        "tpr": 0.94842
+      },
+      {
+        "fpr": 0.17108,
+        "tpr": 0.95204
+      },
+      {
+        "fpr": 0.18484,
+        "tpr": 0.95663
+      },
+      {
+        "fpr": 0.19592,
+        "tpr": 0.96054
+      },
+      {
+        "fpr": 0.20808,
+        "tpr": 0.96395
+      },
+      {
+        "fpr": 0.22159,
+        "tpr": 0.96733
+      },
+      {
+        "fpr": 0.2367,
+        "tpr": 0.97163
+      },
+      {
+        "fpr": 0.25441,
+        "tpr": 0.97525
+      },
+      {
+        "fpr": 0.27373,
+        "tpr": 0.97959
+      },
+      {
+        "fpr": 0.29711,
+        "tpr": 0.98279
+      },
+      {
+        "fpr": 0.31476,
+        "tpr": 0.98529
+      },
+      {
+        "fpr": 0.33776,
+        "tpr": 0.98767
+      },
+      {
+        "fpr": 0.36527,
+        "tpr": 0.9912
+      },
+      {
+        "fpr": 0.38573,
+        "tpr": 0.99442
+      },
+      {
+        "fpr": 0.40932,
+        "tpr": 0.99784
+      },
+      {
+        "fpr": 0.43257,
+        "tpr": 0.99936
+      },
+      {
+        "fpr": 0.46527,
+        "tpr": 0.99993
+      },
+      {
+        "fpr": 0.51681,
+        "tpr": 0.99998
+      },
+      {
+        "fpr": 0.55695,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.59759,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.674,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.78535,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.85432,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 0.96222,
+        "tpr": 1.0
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0
+      }
+    ]
+  },
+  "calibration_metrics": {
+    "brier_score": 0.07902,
+    "expected_calibration_error": 0.085684,
+    "max_calibration_error": 0.372405,
+    "n_bins": 10,
+    "sample_count": 82332,
+    "reliability_diagram": [
+      {
+        "bin": "0.0-0.1",
+        "bin_center": 0.05,
+        "count": 19892,
+        "mean_predicted_prob": 0.00316,
+        "observed_frequency": 0.000151,
+        "calibration_gap": 0.003009
+      },
+      {
+        "bin": "0.1-0.2",
+        "bin_center": 0.15,
+        "count": 1064,
+        "mean_predicted_prob": 0.144186,
+        "observed_frequency": 0.017857,
+        "calibration_gap": 0.126329
+      },
+      {
+        "bin": "0.2-0.3",
+        "bin_center": 0.25,
+        "count": 912,
+        "mean_predicted_prob": 0.253776,
+        "observed_frequency": 0.078947,
+        "calibration_gap": 0.174828
+      },
+      {
+        "bin": "0.3-0.4",
+        "bin_center": 0.35,
+        "count": 2615,
+        "mean_predicted_prob": 0.357058,
+        "observed_frequency": 0.145698,
+        "calibration_gap": 0.21136
+      },
+      {
+        "bin": "0.4-0.5",
+        "bin_center": 0.45,
+        "count": 3935,
+        "mean_predicted_prob": 0.452848,
+        "observed_frequency": 0.147649,
+        "calibration_gap": 0.305198
+      },
+      {
+        "bin": "0.5-0.6",
+        "bin_center": 0.55,
+        "count": 3815,
+        "mean_predicted_prob": 0.548238,
+        "observed_frequency": 0.245609,
+        "calibration_gap": 0.302629
+      },
+      {
+        "bin": "0.6-0.7",
+        "bin_center": 0.65,
+        "count": 4275,
+        "mean_predicted_prob": 0.653171,
+        "observed_frequency": 0.289825,
+        "calibration_gap": 0.363347
+      },
+      {
+        "bin": "0.7-0.8",
+        "bin_center": 0.75,
+        "count": 3204,
+        "mean_predicted_prob": 0.747249,
+        "observed_frequency": 0.374844,
+        "calibration_gap": 0.372405
+      },
+      {
+        "bin": "0.8-0.9",
+        "bin_center": 0.85,
+        "count": 2751,
+        "mean_predicted_prob": 0.847432,
+        "observed_frequency": 0.576881,
+        "calibration_gap": 0.270551
+      },
+      {
+        "bin": "0.9-1.0",
+        "bin_center": 0.95,
+        "count": 39869,
+        "mean_predicted_prob": 0.993601,
+        "observed_frequency": 0.986029,
+        "calibration_gap": 0.007571
+      }
+    ],
+    "note": "Raw XGBoost probabilities should NOT be interpreted as calibrated confidence unless ECE and Brier Score are sufficiently low on a held-out evaluation set."
+  },
+  "baseline_v1_backup_path": "backend/models_storage/baseline_v1_backup/",
+  "calibration_artifact": "backend/models_storage/calibrator_platt.joblib (optional; minimal gain under UNSW-NB15 train->test shift)",
+  "known_limitations": [
+    "42.0% of UNSW-NB15 test rows share an exact 13-feature tuple with train; accuracy drops from ~93.7% (overlap) to ~81.7% (unseen flows) in v1 baseline.",
+    "Train->test attack prior shifts from 68.1% to 55.1%, driving test ECE ~0.085 despite validation ECE ~0.0028.",
+    "Zeek conn.log bytes are payload-only whereas Argus UNSW-NB15 includes headers; short UDP/DNS flows can shift toward Attack.",
+    "13-feature model is NOT trained on live network traffic; it is a benchmark model checked for Zeek compatibility."
+  ]
+}

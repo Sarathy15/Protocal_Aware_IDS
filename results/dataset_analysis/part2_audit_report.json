@@ -1,0 +1,368 @@
+{
+  "dataset_files": {
+    "train_shape": [
+      175341,
+      45
+    ],
+    "test_shape": [
+      82332,
+      45
+    ],
+    "all_columns": [
+      "id",
+      "dur",
+      "proto",
+      "service",
+      "state",
+      "spkts",
+      "dpkts",
+      "sbytes",
+      "dbytes",
+      "rate",
+      "sttl",
+      "dttl",
+      "sload",
+      "dload",
+      "sloss",
+      "dloss",
+      "sinpkt",
+      "dinpkt",
+      "sjit",
+      "djit",
+      "swin",
+      "stcpb",
+      "dtcpb",
+      "dwin",
+      "tcprtt",
+      "synack",
+      "ackdat",
+      "smean",
+      "dmean",
+      "trans_depth",
+      "response_body_len",
+      "ct_srv_src",
+      "ct_state_ttl",
+      "ct_dst_ltm",
+      "ct_src_dport_ltm",
+      "ct_dst_sport_ltm",
+      "ct_dst_src_ltm",
+      "is_ftp_login",
+      "ct_ftp_cmd",
+      "ct_flw_http_mthd",
+      "ct_src_ltm",
+      "ct_srv_dst",
+      "is_sm_ips_ports",
+      "attack_cat",
+      "label"
+    ]
+  },
+  "data_quality": {
+    "missing_train": {},
+    "missing_test": {},
+    "inf_train": {},
+    "inf_test": {},
+    "constant_columns": [],
+    "full_row_duplicates_train": 74301,
+    "full_row_duplicates_test": 28386,
+    "flow13_duplicates_train": 92695,
+    "flow13_label_conflicts_train": 281,
+    "test_rows_overlapping_train_on_13_feats": 34618,
+    "test_unique_keys_overlapping_train": 2164
+  },
+  "class_distribution": {
+    "train_original": {
+      "0": 56000,
+      "1": 119341
+    },
+    "train_original_attack_pct": 68.06,
+    "train_dedup_13feat": {
+      "0": 41358,
+      "1": 41288,
+      "attack_pct": 49.96
+    },
+    "test_official": {
+      "0": 37000,
+      "1": 45332
+    },
+    "test_official_attack_pct": 55.06,
+    "train_attack_categories": {
+      "Normal": 56000,
+      "Generic": 40000,
+      "Exploits": 33393,
+      "Fuzzers": 18184,
+      "DoS": 12264,
+      "Reconnaissance": 10491,
+      "Analysis": 2000,
+      "Backdoor": 1746,
+      "Shellcode": 1133,
+      "Worms": 130
+    },
+    "test_attack_categories": {
+      "Normal": 37000,
+      "Generic": 18871,
+      "Exploits": 11132,
+      "Fuzzers": 6062,
+      "DoS": 4089,
+      "Reconnaissance": 3496,
+      "Analysis": 677,
+      "Backdoor": 583,
+      "Shellcode": 378,
+      "Worms": 44
+    }
+  },
+  "numeric_stats_13feat": {
+    "dur": {
+      "mean": 1.3594,
+      "median": 0.0016,
+      "std": 6.4802,
+      "min": 0.0,
+      "max": 60.0,
+      "q99": 45.3533,
+      "zero_pct": 1.52
+    },
+    "spkts": {
+      "mean": 20.2987,
+      "median": 2.0,
+      "std": 136.8876,
+      "min": 1.0,
+      "max": 9616.0,
+      "q99": 234.0,
+      "zero_pct": 0.0
+    },
+    "dpkts": {
+      "mean": 18.9696,
+      "median": 2.0,
+      "std": 110.2583,
+      "min": 0.0,
+      "max": 10974.0,
+      "q99": 400.0,
+      "zero_pct": 48.07
+    },
+    "sbytes": {
+      "mean": 8844.8438,
+      "median": 430.0,
+      "std": 174765.6443,
+      "min": 28.0,
+      "max": 12965233.0,
+      "q99": 74125.4,
+      "zero_pct": 0.0
+    },
+    "dbytes": {
+      "mean": 14928.9186,
+      "median": 164.0,
+      "std": 143654.2177,
+      "min": 0.0,
+      "max": 14655550.0,
+      "q99": 474367.8,
+      "zero_pct": 48.07
+    },
+    "rate": {
+      "mean": 95406.1871,
+      "median": 3225.8065,
+      "std": 165400.9785,
+      "min": 0.0,
+      "max": 1000000.003,
+      "q99": 1000000.003,
+      "zero_pct": 1.69
+    },
+    "sload": {
+      "mean": 73454033.1941,
+      "median": 879674.75,
+      "std": 188357447.0002,
+      "min": 0.0,
+      "max": 5988000256.0,
+      "q99": 800000000.0,
+      "zero_pct": 1.7
+    },
+    "dload": {
+      "mean": 671205.5742,
+      "median": 1447.0227,
+      "std": 2421312.3888,
+      "min": 0.0,
+      "max": 22422730.0,
+      "q99": 14655893.6,
+      "zero_pct": 48.07
+    },
+    "smean": {
+      "mean": 136.7518,
+      "median": 73.0,
+      "std": 204.6774,
+      "min": 28.0,
+      "max": 1504.0,
+      "q99": 1137.0,
+      "zero_pct": 0.0
+    },
+    "dmean": {
+      "mean": 124.1734,
+      "median": 44.0,
+      "std": 258.3171,
+      "min": 0.0,
+      "max": 1458.0,
+      "q99": 1252.0,
+      "zero_pct": 48.07
+    }
+  },
+  "categorical_cardinality": {
+    "proto": {
+      "train_nunique": 133,
+      "test_nunique": 131,
+      "test_unseen_in_train": [],
+      "top_5_train": {
+        "tcp": 79946,
+        "udp": 63283,
+        "unas": 12084,
+        "arp": 2859,
+        "ospf": 2595
+      }
+    },
+    "service": {
+      "train_nunique": 13,
+      "test_nunique": 13,
+      "test_unseen_in_train": [],
+      "top_5_train": {
+        "-": 94168,
+        "dns": 47294,
+        "http": 18724,
+        "smtp": 5058,
+        "ftp-data": 3995
+      }
+    },
+    "state": {
+      "train_nunique": 9,
+      "test_nunique": 7,
+      "test_unseen_in_train": [
+        "acc",
+        "clo"
+      ],
+      "top_5_train": {
+        "INT": 82275,
+        "FIN": 77825,
+        "CON": 13152,
+        "REQ": 1991,
+        "RST": 83
+      }
+    }
+  },
+  "derived_formula_verification": {
+    "rate_using_(spkts+dpkts-1)/dur": {
+      "median_rel_error": 0.0,
+      "pct_within_5pct": 100.0
+    },
+    "rate_using_(spkts+dpkts)/dur": {
+      "median_rel_error": 0.200003,
+      "pct_within_5pct": 27.34
+    },
+    "sload_using_8*sbytes/dur": {
+      "median_rel_error": 0.333333,
+      "pct_within_5pct": 17.79
+    },
+    "dload_using_8*dbytes/dur": {
+      "median_rel_error": 0.110795,
+      "pct_within_5pct": 28.62
+    },
+    "smean_vs_sbytes/spkts": {
+      "median_abs_diff": 0.0,
+      "pct_within_1_byte": 100.0
+    },
+    "dmean_vs_dbytes/dpkts": {
+      "median_abs_diff": 0.25,
+      "pct_within_1_byte": 100.0
+    }
+  },
+  "baseline_v1_reproduction": {
+    "tn": 27136,
+    "fp": 9864,
+    "fn": 1049,
+    "tp": 44283,
+    "fpr": 0.266595,
+    "fnr": 0.02314,
+    "per_category_performance": {
+      "Analysis": {
+        "count": 677,
+        "detected": 676,
+        "missed": 1,
+        "recall": 0.9985
+      },
+      "Backdoor": {
+        "count": 583,
+        "detected": 581,
+        "missed": 2,
+        "recall": 0.9966
+      },
+      "DoS": {
+        "count": 4089,
+        "detected": 4068,
+        "missed": 21,
+        "recall": 0.9949
+      },
+      "Exploits": {
+        "count": 11132,
+        "detected": 11023,
+        "missed": 109,
+        "recall": 0.9902
+      },
+      "Fuzzers": {
+        "count": 6062,
+        "detected": 5179,
+        "missed": 883,
+        "recall": 0.8543
+      },
+      "Generic": {
+        "count": 18871,
+        "detected": 18862,
+        "missed": 9,
+        "recall": 0.9995
+      },
+      "Normal": {
+        "count": 37000,
+        "correctly_normal": 27136,
+        "false_positives": 9864,
+        "fpr": 0.2666
+      },
+      "Reconnaissance": {
+        "count": 3496,
+        "detected": 3485,
+        "missed": 11,
+        "recall": 0.9969
+      },
+      "Shellcode": {
+        "count": 378,
+        "detected": 365,
+        "missed": 13,
+        "recall": 0.9656
+      },
+      "Worms": {
+        "count": 44,
+        "detected": 44,
+        "missed": 0,
+        "recall": 1.0
+      }
+    },
+    "overlap_subset_metrics": {
+      "count": 34618,
+      "accuracy": 0.9366,
+      "fpr": 0.2374,
+      "recall": 0.9936,
+      "tn": 6509,
+      "fp": 2026,
+      "fn": 168,
+      "tp": 25915
+    },
+    "non_overlap_subset_metrics": {
+      "count": 47714,
+      "accuracy": 0.8173,
+      "fpr": 0.2754,
+      "recall": 0.9542,
+      "tn": 20627,
+      "fp": 7838,
+      "fn": 881,
+      "tp": 18368
+    }
+  },
+  "shap_additivity_check": {
+    "samples_checked": 50,
+    "max_abs_margin_error": 1.430511474609375e-06,
+    "passed_1e_4": true
+  },
+  "lime_substring_collisions": []
+}

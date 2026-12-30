@@ -1,0 +1,49 @@
+%YAML 1.1
+---
+# Suricata EVE JSON configuration snippet for Protocol-Aware Explainable IDS.
+# Merge with your system /etc/suricata/suricata.yaml or run with -c.
+# Monitor ONLY authorized network interfaces.
+
+vars:
+  address-groups:
+    HOME_NET: "[192.168.0.0/16,10.0.0.0/8,172.16.0.0/12]"
+    EXTERNAL_NET: "!$HOME_NET"
+
+outputs:
+  - eve-log:
+      enabled: yes
+      filetype: regular
+      filename: eve.json
+      pcap-file: false
+      community-id: true
+      types:
+        - alert:
+            # Never log raw packet payloads unnecessarily
+            payload: no
+            payload-printable: no
+            packet: no
+            metadata: yes
+            http-body: no
+            http-body-printable: no
+        - flow
+        - dns:
+            query: yes
+            answer: yes
+        - http:
+            extended: no
+        - tls:
+            extended: no
+
+af-packet:
+  - interface: eth0
+    cluster-id: 99
+    cluster-type: cluster_flow
+    defrag: yes
+    use-mmap: yes
+
+logging:
+  default-log-level: notice
+  outputs:
+    - console:
+        enabled: yes
+

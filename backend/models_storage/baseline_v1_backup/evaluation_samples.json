@@ -1,0 +1,1602 @@
+[
+  {
+    "features": {
+      "dur": 0.779776,
+      "spkts": 12.0,
+      "dpkts": 12.0,
+      "sbytes": 586.0,
+      "dbytes": 682.0,
+      "rate": 29.495651,
+      "sload": 5519.53418,
+      "dload": 6422.357422,
+      "smean": 49.0,
+      "dmean": 57.0,
+      "proto": "tcp",
+      "service": "ftp",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.559167
+  },
+  {
+    "features": {
+      "dur": 0.021875,
+      "spkts": 52.0,
+      "dpkts": 42.0,
+      "sbytes": 37496.0,
+      "dbytes": 3380.0,
+      "rate": 4251.428644,
+      "sload": 13449143.0,
+      "dload": 1206857.125,
+      "smean": 721.0,
+      "dmean": 80.0,
+      "proto": "tcp",
+      "service": "smtp",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000112
+  },
+  {
+    "features": {
+      "dur": 1e-05,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 90.0,
+      "dbytes": 0.0,
+      "rate": 100000.0025,
+      "sload": 36000000.0,
+      "dload": 0.0,
+      "smean": 45.0,
+      "dmean": 0.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "REQ"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.142475
+  },
+  {
+    "features": {
+      "dur": 0.017669,
+      "spkts": 38.0,
+      "dpkts": 38.0,
+      "sbytes": 2438.0,
+      "dbytes": 20614.0,
+      "rate": 4244.72246,
+      "sload": 1074876.875,
+      "dload": 9088007.0,
+      "smean": 64.0,
+      "dmean": 542.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 4.1e-05
+  },
+  {
+    "features": {
+      "dur": 0.51117,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 534.0,
+      "dbytes": 268.0,
+      "rate": 29.344443,
+      "sload": 7527.827637,
+      "dload": 3505.682861,
+      "smean": 53.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.349477
+  },
+  {
+    "features": {
+      "dur": 0.001043,
+      "spkts": 2.0,
+      "dpkts": 2.0,
+      "sbytes": 146.0,
+      "dbytes": 178.0,
+      "rate": 2876.318242,
+      "sload": 559923.3125,
+      "dload": 682646.1875,
+      "smean": 73.0,
+      "dmean": 89.0,
+      "proto": "udp",
+      "service": "-",
+      "state": "CON"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000558
+  },
+  {
+    "features": {
+      "dur": 1.861942,
+      "spkts": 10.0,
+      "dpkts": 8.0,
+      "sbytes": 534.0,
+      "dbytes": 354.0,
+      "rate": 9.130252,
+      "sload": 2066.659424,
+      "dload": 1331.942627,
+      "smean": 53.0,
+      "dmean": 44.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.633846
+  },
+  {
+    "features": {
+      "dur": 0.049428,
+      "spkts": 40.0,
+      "dpkts": 42.0,
+      "sbytes": 2558.0,
+      "dbytes": 23532.0,
+      "rate": 1638.747234,
+      "sload": 403819.6875,
+      "dload": 3718054.5,
+      "smean": 64.0,
+      "dmean": 560.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 1.9e-05
+  },
+  {
+    "features": {
+      "dur": 0.048595,
+      "spkts": 52.0,
+      "dpkts": 42.0,
+      "sbytes": 37232.0,
+      "dbytes": 3380.0,
+      "rate": 1913.777135,
+      "sload": 6011482.5,
+      "dload": 543265.75,
+      "smean": 716.0,
+      "dmean": 80.0,
+      "proto": "tcp",
+      "service": "smtp",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000136
+  },
+  {
+    "features": {
+      "dur": 0.520155,
+      "spkts": 22.0,
+      "dpkts": 24.0,
+      "sbytes": 2054.0,
+      "dbytes": 2478.0,
+      "rate": 86.512672,
+      "sload": 30160.24023,
+      "dload": 36527.57422,
+      "smean": 93.0,
+      "dmean": 103.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.00731
+  },
+  {
+    "features": {
+      "dur": 1.243578,
+      "spkts": 10.0,
+      "dpkts": 8.0,
+      "sbytes": 510.0,
+      "dbytes": 354.0,
+      "rate": 13.670233,
+      "sload": 2952.770264,
+      "dload": 1994.245728,
+      "smean": 51.0,
+      "dmean": 44.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.491037
+  },
+  {
+    "features": {
+      "dur": 0.001015,
+      "spkts": 2.0,
+      "dpkts": 2.0,
+      "sbytes": 146.0,
+      "dbytes": 178.0,
+      "rate": 2955.664893,
+      "sload": 575369.4375,
+      "dload": 701477.8125,
+      "smean": 73.0,
+      "dmean": 89.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "CON"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000422
+  },
+  {
+    "features": {
+      "dur": 1.685179,
+      "spkts": 10.0,
+      "dpkts": 8.0,
+      "sbytes": 534.0,
+      "dbytes": 354.0,
+      "rate": 10.087949,
+      "sload": 2283.437012,
+      "dload": 1471.653809,
+      "smean": 53.0,
+      "dmean": 44.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.611756
+  },
+  {
+    "features": {
+      "dur": 0.024343,
+      "spkts": 52.0,
+      "dpkts": 42.0,
+      "sbytes": 37268.0,
+      "dbytes": 3380.0,
+      "rate": 3820.400001,
+      "sload": 12012324.0,
+      "dload": 1084500.625,
+      "smean": 717.0,
+      "dmean": 80.0,
+      "proto": "tcp",
+      "service": "smtp",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 8.9e-05
+  },
+  {
+    "features": {
+      "dur": 6e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 576.0,
+      "dbytes": 0.0,
+      "rate": 166666.6608,
+      "sload": 384000000.0,
+      "dload": 0.0,
+      "smean": 288.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.85781
+  },
+  {
+    "features": {
+      "dur": 0.0,
+      "spkts": 1.0,
+      "dpkts": 0.0,
+      "sbytes": 46.0,
+      "dbytes": 0.0,
+      "rate": 0.0,
+      "sload": 0.0,
+      "dload": 0.0,
+      "smean": 46.0,
+      "dmean": 0.0,
+      "proto": "arp",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.139751
+  },
+  {
+    "features": {
+      "dur": 0.004169,
+      "spkts": 8.0,
+      "dpkts": 10.0,
+      "sbytes": 1040.0,
+      "dbytes": 824.0,
+      "rate": 4077.716628,
+      "sload": 1746222.125,
+      "dload": 1423842.75,
+      "smean": 130.0,
+      "dmean": 82.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000269
+  },
+  {
+    "features": {
+      "dur": 0.824973,
+      "spkts": 6.0,
+      "dpkts": 2.0,
+      "sbytes": 1012.0,
+      "dbytes": 86.0,
+      "rate": 8.485126,
+      "sload": 8184.510254,
+      "dload": 416.983337,
+      "smean": 169.0,
+      "dmean": 43.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "CON"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.439246
+  },
+  {
+    "features": {
+      "dur": 0.728109,
+      "spkts": 14.0,
+      "dpkts": 12.0,
+      "sbytes": 1082.0,
+      "dbytes": 678.0,
+      "rate": 34.335518,
+      "sload": 11042.30273,
+      "dload": 6834.141602,
+      "smean": 77.0,
+      "dmean": 57.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.359211
+  },
+  {
+    "features": {
+      "dur": 0.669679,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 534.0,
+      "dbytes": 268.0,
+      "rate": 22.398792,
+      "sload": 5746.036621,
+      "dload": 2675.908936,
+      "smean": 53.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.285764
+  },
+  {
+    "features": {
+      "dur": 0.001075,
+      "spkts": 2.0,
+      "dpkts": 2.0,
+      "sbytes": 146.0,
+      "dbytes": 178.0,
+      "rate": 2790.69758,
+      "sload": 543255.8125,
+      "dload": 662325.5625,
+      "smean": 73.0,
+      "dmean": 89.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "CON"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000422
+  },
+  {
+    "features": {
+      "dur": 0.093905,
+      "spkts": 52.0,
+      "dpkts": 54.0,
+      "sbytes": 2934.0,
+      "dbytes": 3742.0,
+      "rate": 1118.151301,
+      "sload": 245183.9531,
+      "dload": 312911.9688,
+      "smean": 56.0,
+      "dmean": 69.0,
+      "proto": "tcp",
+      "service": "ftp",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 2.9e-05
+  },
+  {
+    "features": {
+      "dur": 0.222394,
+      "spkts": 14.0,
+      "dpkts": 6.0,
+      "sbytes": 8928.0,
+      "dbytes": 320.0,
+      "rate": 85.433958,
+      "sload": 298245.4375,
+      "dload": 9604.575195,
+      "smean": 638.0,
+      "dmean": 53.0,
+      "proto": "tcp",
+      "service": "ftp-data",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.001753
+  },
+  {
+    "features": {
+      "dur": 2.246989,
+      "spkts": 10.0,
+      "dpkts": 8.0,
+      "sbytes": 588.0,
+      "dbytes": 354.0,
+      "rate": 7.56568,
+      "sload": 1886.969604,
+      "dload": 1103.699219,
+      "smean": 59.0,
+      "dmean": 44.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.730065
+  },
+  {
+    "features": {
+      "dur": 0.0,
+      "spkts": 1.0,
+      "dpkts": 0.0,
+      "sbytes": 46.0,
+      "dbytes": 0.0,
+      "rate": 0.0,
+      "sload": 0.0,
+      "dload": 0.0,
+      "smean": 46.0,
+      "dmean": 0.0,
+      "proto": "arp",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.139751
+  },
+  {
+    "features": {
+      "dur": 1.002086,
+      "spkts": 10.0,
+      "dpkts": 10.0,
+      "sbytes": 814.0,
+      "dbytes": 1426.0,
+      "rate": 18.960448,
+      "sload": 5851.792969,
+      "dload": 10250.61719,
+      "smean": 81.0,
+      "dmean": 143.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.679219
+  },
+  {
+    "features": {
+      "dur": 0.001017,
+      "spkts": 2.0,
+      "dpkts": 2.0,
+      "sbytes": 130.0,
+      "dbytes": 162.0,
+      "rate": 2949.852669,
+      "sload": 511307.7813,
+      "dload": 637168.1875,
+      "smean": 65.0,
+      "dmean": 81.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "CON"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000501
+  },
+  {
+    "features": {
+      "dur": 0.524434,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 588.0,
+      "dbytes": 268.0,
+      "rate": 28.602266,
+      "sload": 8084.907227,
+      "dload": 3417.017334,
+      "smean": 59.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.565822
+  },
+  {
+    "features": {
+      "dur": 0.606277,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 754.0,
+      "dbytes": 268.0,
+      "rate": 24.741167,
+      "sload": 8959.601562,
+      "dload": 2955.744629,
+      "smean": 75.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.523953
+  },
+  {
+    "features": {
+      "dur": 0.200003,
+      "spkts": 22.0,
+      "dpkts": 24.0,
+      "sbytes": 3880.0,
+      "dbytes": 2768.0,
+      "rate": 224.996627,
+      "sload": 148157.7813,
+      "dload": 106118.4063,
+      "smean": 176.0,
+      "dmean": 115.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.00217
+  },
+  {
+    "features": {
+      "dur": 0.84629,
+      "spkts": 10.0,
+      "dpkts": 10.0,
+      "sbytes": 840.0,
+      "dbytes": 1186.0,
+      "rate": 22.450933,
+      "sload": 7146.486328,
+      "dload": 10095.83008,
+      "smean": 84.0,
+      "dmean": 119.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.360577
+  },
+  {
+    "features": {
+      "dur": 0.661887,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 534.0,
+      "dbytes": 268.0,
+      "rate": 22.662479,
+      "sload": 5813.681152,
+      "dload": 2707.410889,
+      "smean": 53.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.29363
+  },
+  {
+    "features": {
+      "dur": 3e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 78.0,
+      "dbytes": 0.0,
+      "rate": 333333.3215,
+      "sload": 104000000.0,
+      "dload": 0.0,
+      "smean": 39.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.756742
+  },
+  {
+    "features": {
+      "dur": 0.103956,
+      "spkts": 48.0,
+      "dpkts": 50.0,
+      "sbytes": 2958.0,
+      "dbytes": 32368.0,
+      "rate": 933.087084,
+      "sload": 222940.4844,
+      "dload": 2441109.75,
+      "smean": 62.0,
+      "dmean": 647.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 4e-05
+  },
+  {
+    "features": {
+      "dur": 0.011612,
+      "spkts": 34.0,
+      "dpkts": 36.0,
+      "sbytes": 2230.0,
+      "dbytes": 13288.0,
+      "rate": 5942.128861,
+      "sload": 1491560.5,
+      "dload": 8900448.0,
+      "smean": 66.0,
+      "dmean": 369.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 2.6e-05
+  },
+  {
+    "features": {
+      "dur": 1.066033,
+      "spkts": 12.0,
+      "dpkts": 18.0,
+      "sbytes": 1580.0,
+      "dbytes": 10168.0,
+      "rate": 27.203661,
+      "sload": 10873.95996,
+      "dload": 72072.8125,
+      "smean": 132.0,
+      "dmean": 565.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.001596
+  },
+  {
+    "features": {
+      "dur": 0.072124,
+      "spkts": 18.0,
+      "dpkts": 20.0,
+      "sbytes": 4232.0,
+      "dbytes": 2560.0,
+      "rate": 513.005402,
+      "sload": 443347.5938,
+      "dload": 269757.6563,
+      "smean": 235.0,
+      "dmean": 128.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000801
+  },
+  {
+    "features": {
+      "dur": 0.607953,
+      "spkts": 10.0,
+      "dpkts": 8.0,
+      "sbytes": 858.0,
+      "dbytes": 1186.0,
+      "rate": 27.962687,
+      "sload": 10171.83887,
+      "dload": 13658.9502,
+      "smean": 86.0,
+      "dmean": 148.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.266492
+  },
+  {
+    "features": {
+      "dur": 0.001775,
+      "spkts": 4.0,
+      "dpkts": 4.0,
+      "sbytes": 536.0,
+      "dbytes": 304.0,
+      "rate": 3943.661946,
+      "sload": 1811831.0,
+      "dload": 1027605.625,
+      "smean": 134.0,
+      "dmean": 76.0,
+      "proto": "udp",
+      "service": "-",
+      "state": "CON"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.000143
+  },
+  {
+    "features": {
+      "dur": 0.465046,
+      "spkts": 14.0,
+      "dpkts": 10.0,
+      "sbytes": 774.0,
+      "dbytes": 556.0,
+      "rate": 49.457474,
+      "sload": 12368.66895,
+      "dload": 8618.50293,
+      "smean": 55.0,
+      "dmean": 56.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 0,
+    "attack_cat": "Normal",
+    "predicted_attack_prob": 0.715998
+  },
+  {
+    "features": {
+      "dur": 8e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 125000.0003,
+      "sload": 57000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.976641
+  },
+  {
+    "features": {
+      "dur": 7e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 142857.1409,
+      "sload": 65142856.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.975283
+  },
+  {
+    "features": {
+      "dur": 0.380269,
+      "spkts": 12.0,
+      "dpkts": 30.0,
+      "sbytes": 920.0,
+      "dbytes": 33546.0,
+      "rate": 107.818415,
+      "sload": 17755.85156,
+      "dload": 682211.8125,
+      "smean": 77.0,
+      "dmean": 1118.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.995104
+  },
+  {
+    "features": {
+      "dur": 2e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 500000.0013,
+      "sload": 228000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.967599
+  },
+  {
+    "features": {
+      "dur": 0.370493,
+      "spkts": 24.0,
+      "dpkts": 8.0,
+      "sbytes": 23334.0,
+      "dbytes": 354.0,
+      "rate": 83.672297,
+      "sload": 482859.3438,
+      "dload": 6693.783691,
+      "smean": 972.0,
+      "dmean": 44.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.878692
+  },
+  {
+    "features": {
+      "dur": 9e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 156.0,
+      "dbytes": 0.0,
+      "rate": 111111.1072,
+      "sload": 69333328.0,
+      "dload": 0.0,
+      "smean": 78.0,
+      "dmean": 0.0,
+      "proto": "gre",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "DoS",
+    "predicted_attack_prob": 0.937436
+  },
+  {
+    "features": {
+      "dur": 5e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 200000.0051,
+      "sload": 91200000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.974707
+  },
+  {
+    "features": {
+      "dur": 1.456649,
+      "spkts": 60.0,
+      "dpkts": 16.0,
+      "sbytes": 68053.0,
+      "dbytes": 698.0,
+      "rate": 51.488041,
+      "sload": 367523.0,
+      "dload": 3597.297852,
+      "smean": 1134.0,
+      "dmean": 44.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.366523
+  },
+  {
+    "features": {
+      "dur": 8e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 200.0,
+      "dbytes": 0.0,
+      "rate": 125000.0003,
+      "sload": 100000000.0,
+      "dload": 0.0,
+      "smean": 100.0,
+      "dmean": 0.0,
+      "proto": "mobile",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "DoS",
+    "predicted_attack_prob": 0.989792
+  },
+  {
+    "features": {
+      "dur": 2e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 500000.0013,
+      "sload": 228000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.967599
+  },
+  {
+    "features": {
+      "dur": 1.1e-05,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 90909.0902,
+      "sload": 41454544.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.975304
+  },
+  {
+    "features": {
+      "dur": 8e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 125000.0003,
+      "sload": 57000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.976641
+  },
+  {
+    "features": {
+      "dur": 5e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 200000.0051,
+      "sload": 91200000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.974707
+  },
+  {
+    "features": {
+      "dur": 1.1e-05,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 180.0,
+      "dbytes": 0.0,
+      "rate": 90909.0902,
+      "sload": 65454544.0,
+      "dload": 0.0,
+      "smean": 90.0,
+      "dmean": 0.0,
+      "proto": "argus",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.930544
+  },
+  {
+    "features": {
+      "dur": 3e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 333333.3215,
+      "sload": 152000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.966333
+  },
+  {
+    "features": {
+      "dur": 0.185286,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 1144.0,
+      "dbytes": 268.0,
+      "rate": 80.955927,
+      "sload": 44471.78906,
+      "dload": 9671.535156,
+      "smean": 114.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.996799
+  },
+  {
+    "features": {
+      "dur": 4e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 250000.0006,
+      "sload": 114000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.974707
+  },
+  {
+    "features": {
+      "dur": 3e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 200.0,
+      "dbytes": 0.0,
+      "rate": 333333.3215,
+      "sload": 266666656.0,
+      "dload": 0.0,
+      "smean": 100.0,
+      "dmean": 0.0,
+      "proto": "unas",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.990821
+  },
+  {
+    "features": {
+      "dur": 1.453837,
+      "spkts": 26.0,
+      "dpkts": 60.0,
+      "sbytes": 1224.0,
+      "dbytes": 57354.0,
+      "rate": 58.465975,
+      "sload": 6476.654297,
+      "dload": 310345.6563,
+      "smean": 47.0,
+      "dmean": 956.0,
+      "proto": "tcp",
+      "service": "pop3",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "DoS",
+    "predicted_attack_prob": 0.998634
+  },
+  {
+    "features": {
+      "dur": 9e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 111111.1072,
+      "sload": 50666664.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.974583
+  },
+  {
+    "features": {
+      "dur": 0.52179,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 684.0,
+      "dbytes": 268.0,
+      "rate": 28.747196,
+      "sload": 9444.412109,
+      "dload": 3434.331543,
+      "smean": 68.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Shellcode",
+    "predicted_attack_prob": 0.561018
+  },
+  {
+    "features": {
+      "dur": 4e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 250000.0006,
+      "sload": 114000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.974707
+  },
+  {
+    "features": {
+      "dur": 7.6e-05,
+      "spkts": 1.0,
+      "dpkts": 0.0,
+      "sbytes": 60.0,
+      "dbytes": 0.0,
+      "rate": 0.0,
+      "sload": 0.0,
+      "dload": 0.0,
+      "smean": 60.0,
+      "dmean": 0.0,
+      "proto": "swipe",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.954037
+  },
+  {
+    "features": {
+      "dur": 0.224564,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 532.0,
+      "dbytes": 268.0,
+      "rate": 66.796102,
+      "sload": 17064.17773,
+      "dload": 7979.907715,
+      "smean": 53.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Fuzzers",
+    "predicted_attack_prob": 0.788439
+  },
+  {
+    "features": {
+      "dur": 9e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 111111.1072,
+      "sload": 50666664.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.974583
+  },
+  {
+    "features": {
+      "dur": 0.621196,
+      "spkts": 12.0,
+      "dpkts": 8.0,
+      "sbytes": 1058.0,
+      "dbytes": 766.0,
+      "rate": 30.586161,
+      "sload": 12492.03223,
+      "dload": 8641.395508,
+      "smean": 88.0,
+      "dmean": 96.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Fuzzers",
+    "predicted_attack_prob": 0.959583
+  },
+  {
+    "features": {
+      "dur": 6e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 166666.6608,
+      "sload": 76000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.974707
+  },
+  {
+    "features": {
+      "dur": 7e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 75.0,
+      "dbytes": 0.0,
+      "rate": 142857.1409,
+      "sload": 43428572.0,
+      "dload": 0.0,
+      "smean": 38.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Reconnaissance",
+    "predicted_attack_prob": 0.778419
+  },
+  {
+    "features": {
+      "dur": 0.712448,
+      "spkts": 12.0,
+      "dpkts": 8.0,
+      "sbytes": 1068.0,
+      "dbytes": 738.0,
+      "rate": 26.668613,
+      "sload": 10993.08301,
+      "dload": 7253.862793,
+      "smean": 89.0,
+      "dmean": 92.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Fuzzers",
+    "predicted_attack_prob": 0.950255
+  },
+  {
+    "features": {
+      "dur": 3e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 200.0,
+      "dbytes": 0.0,
+      "rate": 333333.3215,
+      "sload": 266666656.0,
+      "dload": 0.0,
+      "smean": 100.0,
+      "dmean": 0.0,
+      "proto": "qnx",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Fuzzers",
+    "predicted_attack_prob": 0.990821
+  },
+  {
+    "features": {
+      "dur": 1.454074,
+      "spkts": 10.0,
+      "dpkts": 10.0,
+      "sbytes": 842.0,
+      "dbytes": 2690.0,
+      "rate": 13.066735,
+      "sload": 4170.351562,
+      "dload": 13319.81738,
+      "smean": 84.0,
+      "dmean": 269.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.99204
+  },
+  {
+    "features": {
+      "dur": 1.032417,
+      "spkts": 32.0,
+      "dpkts": 14.0,
+      "sbytes": 26380.0,
+      "dbytes": 728.0,
+      "rate": 43.587036,
+      "sload": 198028.5,
+      "dload": 5238.193359,
+      "smean": 824.0,
+      "dmean": 52.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Fuzzers",
+    "predicted_attack_prob": 0.502781
+  },
+  {
+    "features": {
+      "dur": 8e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 200.0,
+      "dbytes": 0.0,
+      "rate": 125000.0003,
+      "sload": 100000000.0,
+      "dload": 0.0,
+      "smean": 100.0,
+      "dmean": 0.0,
+      "proto": "wb-mon",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.989792
+  },
+  {
+    "features": {
+      "dur": 0.668176,
+      "spkts": 10.0,
+      "dpkts": 8.0,
+      "sbytes": 564.0,
+      "dbytes": 354.0,
+      "rate": 25.442399,
+      "sload": 6082.22998,
+      "dload": 3711.596924,
+      "smean": 56.0,
+      "dmean": 44.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Reconnaissance",
+    "predicted_attack_prob": 0.97662
+  },
+  {
+    "features": {
+      "dur": 0.791492,
+      "spkts": 10.0,
+      "dpkts": 12.0,
+      "sbytes": 832.0,
+      "dbytes": 4594.0,
+      "rate": 26.53217,
+      "sload": 7570.512695,
+      "dload": 42572.76172,
+      "smean": 83.0,
+      "dmean": 383.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.993125
+  },
+  {
+    "features": {
+      "dur": 1e-06,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 114.0,
+      "dbytes": 0.0,
+      "rate": 1000000.003,
+      "sload": 456000000.0,
+      "dload": 0.0,
+      "smean": 57.0,
+      "dmean": 0.0,
+      "proto": "udp",
+      "service": "dns",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Generic",
+    "predicted_attack_prob": 0.970494
+  },
+  {
+    "features": {
+      "dur": 1.2e-05,
+      "spkts": 2.0,
+      "dpkts": 0.0,
+      "sbytes": 200.0,
+      "dbytes": 0.0,
+      "rate": 90909.0902,
+      "sload": 72727272.0,
+      "dload": 0.0,
+      "smean": 100.0,
+      "dmean": 0.0,
+      "proto": "cftp",
+      "service": "-",
+      "state": "INT"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.984083
+  },
+  {
+    "features": {
+      "dur": 1.226318,
+      "spkts": 12.0,
+      "dpkts": 18.0,
+      "sbytes": 910.0,
+      "dbytes": 17588.0,
+      "rate": 23.648026,
+      "sload": 5447.200684,
+      "dload": 108363.4063,
+      "smean": 76.0,
+      "dmean": 977.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.996781
+  },
+  {
+    "features": {
+      "dur": 0.618011,
+      "spkts": 20.0,
+      "dpkts": 36.0,
+      "sbytes": 2898.0,
+      "dbytes": 40154.0,
+      "rate": 88.99518,
+      "sload": 35649.85156,
+      "dload": 505350.2188,
+      "smean": 145.0,
+      "dmean": 1115.0,
+      "proto": "tcp",
+      "service": "http",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Exploits",
+    "predicted_attack_prob": 0.996708
+  },
+  {
+    "features": {
+      "dur": 0.153847,
+      "spkts": 10.0,
+      "dpkts": 6.0,
+      "sbytes": 732.0,
+      "dbytes": 268.0,
+      "rate": 97.499468,
+      "sload": 34267.8125,
+      "dload": 11647.93652,
+      "smean": 73.0,
+      "dmean": 45.0,
+      "proto": "tcp",
+      "service": "-",
+      "state": "FIN"
+    },
+    "true_label": 1,
+    "attack_cat": "Shellcode",
+    "predicted_attack_prob": 0.783341
+  }
+]

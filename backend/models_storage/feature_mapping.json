@@ -1,0 +1,11 @@
+{
+  "schema_name": "unsw_nb15_flow13_argus_verified",
+  "sload_formula": "8 * sbytes * (spkts - 1) / (spkts * dur) if dur > 0 and spkts > 1",
+  "dload_formula": "8 * dbytes * (dpkts - 1) / (dpkts * dur) if dur > 0 and dpkts > 1",
+  "rate_formula": "(spkts + dpkts - 1) / dur if dur > 0",
+  "caveats": [
+    "Zeek conn.log orig_bytes/resp_bytes count payload bytes only; UNSW-NB15 Argus sbytes/dbytes include IP/transport headers.",
+    "Zeek conn_state differs semantically from Argus state; mapped cautiously as approximate.",
+    "Packet-level UNSW-NB15 features (sttl, dttl, swin, dwin, tcprtt, etc.) are unavailable in standard Zeek conn.log and never silently imputed."
+  ]
+}

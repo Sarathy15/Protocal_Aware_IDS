@@ -1,0 +1,49 @@
+# Environment and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Data, live logs, and large model artifacts
+data/logs/zeek/*
+data/logs/suricata/*
+data/datasets/*
+!data/logs/zeek/.gitkeep
+!data/logs/suricata/.gitkeep
+!data/datasets/.gitkeep
+*.pcap
+*.pcapng
+*.log
+*.joblib
+*.pkl
+*.ubj
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

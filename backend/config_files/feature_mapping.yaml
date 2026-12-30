@@ -1,0 +1,241 @@
+# Configurable Feature Mapping Specification
+# Distinguishes:
+#   - captured: directly observable from Zeek conn.log / Suricata eve.json
+#   - derived: mathematically justified calculation from captured fields
+#   - unavailable: NOT present in standard Zeek conn.log / Suricata eve.json
+#
+# Research Integrity Rule:
+#   Never silently fill `unavailable` features with arbitrary defaults (e.g., 0).
+#   Records missing required model features are marked UNSUPPORTED for that model.
+
+schema_name: unsw_nb15_core
+schema_version: "1.0.0"
+
+# Target binary classification label mapping (during training)
+target_column: label
+attack_category_column: attack_cat
+
+# Required features for the UNSW-NB15 model (compact, defensible research subset
+# that uses standard flow statistics & protocol indicators without packet payloads).
+# If a dataset provides the full 42 UNSW-NB15 features, the preprocessor automatically
+# selects the features specified in the trained model metadata.
+features:
+  - name: dur
+    dtype: float
+    category: captured
+    zeek_field: duration
+    suricata_field: flow.age
+    description: Record total duration in seconds.
+    constraints:
+      min: 0.0
+
+  - name: proto
+    dtype: category
+    category: captured
+    zeek_field: proto
+    suricata_field: proto
+    description: Transaction protocol (tcp, udp, icmp, etc.).
+
+  - name: service
+    dtype: category
+    category: captured
+    zeek_field: service
+    suricata_field: app_proto
+    description: Application-layer service (http, dns, ssl, ssh, ftp, -).
+
+  - name: state
+    dtype: category
+    category: derived
+    zeek_field: conn_state
+    suricata_field: flow.state
+    description: Connection state mapped cautiously from Zeek conn_state (NOT identical to UNSW Argus state).
+    mapping_note: "Zeek conn_state (SF, S0, REJ, RSTO, etc.) differs in semantics from Argus state (FIN, INT, CON, REQ, RST). Explicitly flagged as approximate."
+
+  - name: spkts
+    dtype: int
+    category: captured
+    zeek_field: orig_pkts
+    suricata_field: flow.pkts_toserver
+    description: Source to destination packet count.
+    constraints:
+      min: 0
+
+  - name: dpkts
+    dtype: int
+    category: captured
+    zeek_field: resp_pkts
+    suricata_field: flow.pkts_toclient
+    description: Destination to source packet count.
+    constraints:
+      min: 0
+
+  - name: sbytes
+    dtype: int
+    category: captured
+    zeek_field: orig_bytes
+    suricata_field: flow.bytes_toserver
+    description: Source to destination transaction bytes (payload bytes in Zeek conn.log).
+    constraints:
+      min: 0
+
+  - name: dbytes
+    dtype: int
+    category: captured
+    zeek_field: resp_bytes
+    suricata_field: flow.bytes_toclient
+    description: Destination to source transaction bytes (payload bytes in Zeek conn.log).
+    constraints:
+      min: 0
+
+  - name: rate
+    dtype: float
+    category: derived
+    formula: "(spkts + dpkts - 1) / dur if dur > 0 else 0.0"
+    depends_on: [spkts, dpkts, dur]
+    description: Approximate packet rate (packets per second) derived from duration and packet counts.
+    constraints:
+      min: 0.0
+
+  - name: sload
+    dtype: float
+    category: derived
+    formula: "(sbytes * 8.0 * (spkts - 1) / spkts) / dur if dur > 0 and spkts > 1 else ((sbytes * 8.0) / dur if dur > 0 else 0.0)"
+    depends_on: [sbytes, spkts, dur]
+    description: Exact Argus source bits per second verified against UNSW-NB15 (median rel error 0.0000, 100% within 2%).
+    constraints:
+      min: 0.0
+
+  - name: dload
+    dtype: float
+    category: derived
+    formula: "(dbytes * 8.0 * (dpkts - 1) / dpkts) / dur if dur > 0 and dpkts > 1 else ((dbytes * 8.0) / dur if dur > 0 else 0.0)"
+    depends_on: [dbytes, dpkts, dur]
+    description: Exact Argus destination bits per second verified against UNSW-NB15 (median rel error 0.000161, 100% within 2%).
+    constraints:
+      min: 0.0
+
+  - name: smean
+    dtype: float
+    category: derived
+    formula: "sbytes / spkts if spkts > 0 else 0.0"
+    depends_on: [sbytes, spkts]
+    description: Mean packet payload size transmitted by source.
+    constraints:
+      min: 0.0
+
+  - name: dmean
+    dtype: float
+    category: derived
+    formula: "dbytes / dpkts if dpkts > 0 else 0.0"
+    depends_on: [dbytes, dpkts]
+    description: Mean packet payload size transmitted by destination.
+    constraints:
+      min: 0.0
+
+  # Features below are NOT available in standard Zeek conn.log without custom scripts
+  # or packet-level inspection. They are explicitly marked unavailable so compatibility
+  # checks reject live records when a full UNSW-NB15 model requires them.
+  - name: sttl
+    dtype: int
+    category: unavailable
+    description: Source to destination time to live value (requires packet-level TTL extraction).
+    constraints:
+      min: 0
+      max: 255
+
+  - name: dttl
+    dtype: int
+    category: unavailable
+    description: Destination to source time to live value (requires packet-level TTL extraction).
+    constraints:
+      min: 0
+      max: 255
+
+  - name: sinpkt
+    dtype: float
+    category: unavailable
+    description: Source interpacket arrival time in ms (not in standard Zeek conn.log).
+    constraints:
+      min: 0.0
+
+  - name: dinpkt
+    dtype: float
+    category: unavailable
+    description: Destination interpacket arrival time in ms (not in standard Zeek conn.log).
+    constraints:
+      min: 0.0
+
+  - name: sjit
+    dtype: float
+    category: unavailable
+    description: Source jitter in ms (not in standard Zeek conn.log).
+    constraints:
+      min: 0.0
+
+  - name: djit
+    dtype: float
+    category: unavailable
+    description: Destination jitter in ms (not in standard Zeek conn.log).
+    constraints:
+      min: 0.0
+
+  - name: swin
+    dtype: int
+    category: unavailable
+    description: Source TCP window advertisement (not in standard Zeek conn.log).
+    constraints:
+      min: 0
+      max: 65535
+
+  - name: dwin
+    dtype: int
+    category: unavailable
+    description: Destination TCP window advertisement (not in standard Zeek conn.log).
+    constraints:
+      min: 0
+      max: 65535
+
+  - name: tcprtt
+    dtype: float
+    category: unavailable
+    description: TCP connection setup round-trip time (requires SYN/ACK/ACK timestamps).
+    constraints:
+      min: 0.0
+
+  - name: synack
+    dtype: float
+    category: unavailable
+    description: Time between SYN and SYN-ACK packets.
+    constraints:
+      min: 0.0
+
+  - name: ackdat
+    dtype: float
+    category: unavailable
+    description: Time between SYN-ACK and ACK packets.
+    constraints:
+      min: 0.0
+
+# Cautious mapping table: Zeek conn_state -> approximate UNSW-NB15 state
+zeek_to_unsw_state:
+  SF: FIN
+  S0: INT
+  S1: CON
+  S2: FIN
+  S3: FIN
+  REJ: RST
+  RSTO: RST
+  RSTR: RST
+  RSTOS0: RST
+  RSTRH: RST
+  SH: REQ
+  SHR: REQ
+  OTH: OTH
+
+# Note: Live Zeek conn.log maps directly to the 13 flow-level features listed above
+# (dur, proto, service, state, spkts, dpkts, sbytes, dbytes, rate, sload, dload, smean, dmean).
+# When a model is trained strictly on these 13 flow-compatible features (e.g., UNSW-NB15
+# flow-compatible variant), live Zeek events are COMPATIBLE and scored directly.
+# When a model requires packet-level features (sttl, swin, tcprtt, etc.), live Zeek
+# records are explicitly flagged as UNSUPPORTED with missing feature names reported.
+

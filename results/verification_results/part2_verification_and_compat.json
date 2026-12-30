@@ -1,0 +1,398 @@
+{
+  "configuration_overhead_ms": {
+    "config_a_xgboost_only_mean_ms": 16.629,
+    "config_b_xgboost_shap_lime_mean_ms": 97.64,
+    "config_c_full_verification_mean_ms": 760.68
+  },
+  "verification_suite_summary": {
+    "records_tested": 12,
+    "outcomes": {
+      "VERIFIED": 3,
+      "PARTIALLY VERIFIED": 9,
+      "UNVERIFIED": 0
+    },
+    "mean_shap_lime_top_k_overlap": 0.4167,
+    "mean_shap_lime_spearman": 0.2035,
+    "mean_directional_consistency": 0.4792,
+    "mean_perturbation_stability": 0.9129
+  },
+  "per_record_results": [
+    {
+      "index": 1,
+      "attack_cat": "Normal",
+      "true_label": 0,
+      "predicted_label": "Normal",
+      "attack_prob": 0.349,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.75,
+      "ranking_agreement_spearman": 0.210819,
+      "shap_lime_top_k_overlap": 0.0,
+      "shap_lime_spearman": -0.501745,
+      "perturbation_stability": 0.911728,
+      "top_shap_features": [
+        "dbytes",
+        "dmean",
+        "service",
+        "sbytes"
+      ],
+      "top_lime_features": [
+        "proto",
+        "rate",
+        "state",
+        "dload"
+      ]
+    },
+    {
+      "index": 2,
+      "attack_cat": "Normal",
+      "true_label": 0,
+      "predicted_label": "Normal",
+      "attack_prob": 0.1337,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.555556,
+      "ranking_agreement_spearman": 0.774597,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.178544,
+      "perturbation_stability": 0.944212,
+      "top_shap_features": [
+        "spkts",
+        "state",
+        "sload",
+        "service"
+      ],
+      "top_lime_features": [
+        "proto",
+        "service",
+        "state",
+        "dload"
+      ]
+    },
+    {
+      "index": 3,
+      "attack_cat": "Normal",
+      "true_label": 0,
+      "predicted_label": "Attack",
+      "attack_prob": 0.5996,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.5,
+      "ranking_agreement_spearman": null,
+      "shap_lime_top_k_overlap": 0.6,
+      "shap_lime_spearman": 0.483189,
+      "perturbation_stability": 1.0,
+      "top_shap_features": [
+        "dload",
+        "smean",
+        "rate",
+        "sload"
+      ],
+      "top_lime_features": [
+        "service",
+        "proto",
+        "dload",
+        "rate"
+      ]
+    },
+    {
+      "index": 4,
+      "attack_cat": "Normal",
+      "true_label": 0,
+      "predicted_label": "Attack",
+      "attack_prob": 0.8673,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.291667,
+      "ranking_agreement_spearman": -0.258199,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.11349,
+      "perturbation_stability": 0.913211,
+      "top_shap_features": [
+        "dmean",
+        "rate",
+        "service",
+        "sbytes"
+      ],
+      "top_lime_features": [
+        "service",
+        "proto",
+        "rate",
+        "dpkts"
+      ]
+    },
+    {
+      "index": 5,
+      "attack_cat": "Generic",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.9999,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.25,
+      "ranking_agreement_spearman": 0.258199,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.342259,
+      "perturbation_stability": 0.926831,
+      "top_shap_features": [
+        "service",
+        "dload",
+        "sbytes",
+        "smean"
+      ],
+      "top_lime_features": [
+        "service",
+        "dload",
+        "proto",
+        "dpkts"
+      ]
+    },
+    {
+      "index": 6,
+      "attack_cat": "Generic",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.9999,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.25,
+      "ranking_agreement_spearman": 0.258199,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.355681,
+      "perturbation_stability": 0.925294,
+      "top_shap_features": [
+        "service",
+        "dload",
+        "sbytes",
+        "smean"
+      ],
+      "top_lime_features": [
+        "proto",
+        "dload",
+        "service",
+        "state"
+      ]
+    },
+    {
+      "index": 7,
+      "attack_cat": "Exploits",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.9944,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.277778,
+      "ranking_agreement_spearman": 0.316228,
+      "shap_lime_top_k_overlap": 0.6,
+      "shap_lime_spearman": 0.389235,
+      "perturbation_stability": 0.847295,
+      "top_shap_features": [
+        "proto",
+        "sbytes",
+        "rate",
+        "dload"
+      ],
+      "top_lime_features": [
+        "service",
+        "dload",
+        "proto",
+        "dmean"
+      ]
+    },
+    {
+      "index": 8,
+      "attack_cat": "Exploits",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.9987,
+      "outcome": "VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.666667,
+      "ranking_agreement_spearman": -0.210819,
+      "shap_lime_top_k_overlap": 0.6,
+      "shap_lime_spearman": 0.095571,
+      "perturbation_stability": 0.809996,
+      "top_shap_features": [
+        "service",
+        "dload",
+        "dbytes",
+        "rate"
+      ],
+      "top_lime_features": [
+        "proto",
+        "service",
+        "dload",
+        "rate"
+      ]
+    },
+    {
+      "index": 9,
+      "attack_cat": "Fuzzers",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.9973,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.25,
+      "ranking_agreement_spearman": 0.258199,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.566955,
+      "perturbation_stability": 0.911629,
+      "top_shap_features": [
+        "proto",
+        "dload",
+        "sbytes",
+        "sload"
+      ],
+      "top_lime_features": [
+        "proto",
+        "dload",
+        "rate",
+        "state"
+      ]
+    },
+    {
+      "index": 10,
+      "attack_cat": "Fuzzers",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.991,
+      "outcome": "VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.833333,
+      "ranking_agreement_spearman": 0.774597,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.011946,
+      "perturbation_stability": 0.934911,
+      "top_shap_features": [
+        "service",
+        "sbytes",
+        "dmean",
+        "rate"
+      ],
+      "top_lime_features": [
+        "proto",
+        "rate",
+        "dload",
+        "sload"
+      ]
+    },
+    {
+      "index": 11,
+      "attack_cat": "DoS",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.9999,
+      "outcome": "VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.75,
+      "ranking_agreement_spearman": 0.774597,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.394676,
+      "perturbation_stability": 0.924816,
+      "top_shap_features": [
+        "proto",
+        "sbytes",
+        "dload",
+        "smean"
+      ],
+      "top_lime_features": [
+        "proto",
+        "service",
+        "dload",
+        "state"
+      ]
+    },
+    {
+      "index": 12,
+      "attack_cat": "Reconnaissance",
+      "true_label": 1,
+      "predicted_label": "Attack",
+      "attack_prob": 0.9923,
+      "outcome": "PARTIALLY VERIFIED",
+      "valid_rate": 1.0,
+      "directional_consistency": 0.375,
+      "ranking_agreement_spearman": 0.774597,
+      "shap_lime_top_k_overlap": 0.4,
+      "shap_lime_spearman": 0.011946,
+      "perturbation_stability": 0.904687,
+      "top_shap_features": [
+        "sbytes",
+        "smean",
+        "rate",
+        "dload"
+      ],
+      "top_lime_features": [
+        "proto",
+        "dload",
+        "rate",
+        "state"
+      ]
+    }
+  ],
+  "zeek_compatibility_tests": [
+    {
+      "uid": "Czeek1",
+      "proto": "tcp",
+      "compatible_with_flow13": true,
+      "flow13_prediction": "Attack",
+      "flow13_attack_prob": 0.947928,
+      "compatible_with_full_unsw": false,
+      "full_unsw_missing": [
+        "sttl",
+        "dttl",
+        "swin",
+        "dwin",
+        "tcprtt"
+      ],
+      "mapping_warnings": [
+        "Zeek conn_state='SF' approximately mapped to UNSW state='FIN' (semantics differ from Argus)."
+      ]
+    },
+    {
+      "uid": "Czeek2",
+      "proto": "udp",
+      "compatible_with_flow13": true,
+      "flow13_prediction": "Attack",
+      "flow13_attack_prob": 0.996754,
+      "compatible_with_full_unsw": false,
+      "full_unsw_missing": [
+        "sttl",
+        "dttl",
+        "swin",
+        "dwin",
+        "tcprtt"
+      ],
+      "mapping_warnings": [
+        "Zeek conn_state='SF' approximately mapped to UNSW state='FIN' (semantics differ from Argus)."
+      ]
+    },
+    {
+      "uid": "Czeek3",
+      "proto": "tcp",
+      "compatible_with_flow13": true,
+      "flow13_prediction": "Normal",
+      "flow13_attack_prob": 0.110201,
+      "compatible_with_full_unsw": false,
+      "full_unsw_missing": [
+        "sttl",
+        "dttl",
+        "swin",
+        "dwin",
+        "tcprtt"
+      ],
+      "mapping_warnings": [
+        "Application service not identified by sensor; recorded as '-'.",
+        "Zeek conn_state='S0' approximately mapped to UNSW state='INT' (semantics differ from Argus)."
+      ]
+    }
+  ],
+  "constraint_validation_on_200_real_unsw_rows": {
+    "accepted": 186,
+    "rejected": 14,
+    "acceptance_rate_pct": 93.0,
+    "violation_counts_by_rule": {
+      "DEP_002": 14
+    }
+  }
+}
